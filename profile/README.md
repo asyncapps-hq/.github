@@ -1,42 +1,42 @@
 <div align="center">
 
+<img src="https://avatars.githubusercontent.com/u/313651138?s=160" width="96" height="96" alt="Asyncapps" />
+
 # Asyncapps
 
 **Engineering studio · Malaysia**
 
-Reliable delivery · Playwright E2E · Accessibility · Tools teams actually ship with
+Reliable delivery · Playwright E2E · Accessibility · Tooling that earns its keep
 
-[asyncapps.org](https://asyncapps.org/) · [GitHub](https://github.com/asyncapps-hq)
+[Website](https://asyncapps.org/) · [Org](https://github.com/asyncapps-hq) · [Maintainer @KhyFee](https://github.com/KhyFee)
 
 </div>
 
 ---
 
-## What we build
+## Products
 
-| Project | One-liner |
-|---------|-----------|
-| **[Deflake](https://github.com/asyncapps-hq/Deflake)** | Catch flaky Playwright tests before they gaslight your CI |
-| **[A11yGuard](https://github.com/asyncapps-hq/A11yGuard)** | Accessibility guardrails for real product pipelines |
-| **[LensQA](https://github.com/asyncapps-hq/LensQA)** | Visual / QA tooling for modern web apps |
-| **[DocuSource](https://github.com/asyncapps-hq/DocuSource)** | Docs + knowledge-source tooling |
-| **[MarginWatch](https://github.com/asyncapps-hq/MarginWatch)** | Price / margin monitoring for B2B ops |
-| **[SafeMigrate](https://github.com/asyncapps-hq/SafeMigrate)** | Safer database migration workflows |
+| | Project | What it does |
+|---|---------|--------------|
+| 1 | **[Deflake](https://github.com/asyncapps-hq/Deflake)** | Catch flaky Playwright tests before they gaslight CI |
+| 2 | **[A11yGuard](https://github.com/asyncapps-hq/A11yGuard)** | Accessibility guardrails in real product pipelines |
+| 3 | **[LensQA](https://github.com/asyncapps-hq/LensQA)** | Visual / QA tooling for modern web apps |
+| 4 | **[SafeMigrate](https://github.com/asyncapps-hq/SafeMigrate)** | Safer database migration workflows |
+| 5 | **[MarginWatch](https://github.com/asyncapps-hq/MarginWatch)** | Price and margin monitoring for B2B ops |
+| 6 | **[DocuSource](https://github.com/asyncapps-hq/DocuSource)** | Docs and knowledge-source tooling |
+| 7 | **[daily-ship-log](https://github.com/asyncapps-hq/daily-ship-log)** | Lightweight daily shipping + a11y tips |
 
-## Principles
+## How we work
 
-- Ship the smallest thing that works — then prove it with tests and CI
-- Accessibility and reliability are product features, not afterthoughts
+- Smallest change that works — proven with tests and CI
+- Accessibility and reliability are product features
 - Prefer open, reviewable diffs over black-box magic
+- Contribute upstream; keep useful tools public
 
-## Open source
+## Contributing
 
-We contribute upstream (Playwright, a11y, developer infrastructure) and keep our own products public when they help others.
-
-PRs welcome on product repos — see each project's `CONTRIBUTING.md`.
+Open an issue or PR on any product repo. Each project has its own `CONTRIBUTING.md` and CI.
 
 ---
 
-<p align="center">
-  <sub>Asyncapps · Malaysia · <a href="https://asyncapps.org/">asyncapps.org</a></sub>
-</p>
+<p align="center"><sub>Asyncapps · Malaysia · <a href="https://asyncapps.org/">asyncapps.org</a></sub></p>
